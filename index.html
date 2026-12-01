@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a27">
+  <meta name="description" content="EDU ROBOTICS — 7-сыныпқа арналған робототехника миссиялары, симуляциялар және зертханалық журнал.">
+  <title>EDU ROBOTICS · Миссиялар зертханасы</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="lessons.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#home"><span class="brand-icon">✳</span><span>EDU<span class="brand-accent">ROBOTICS</span><small>ОҚУШЫЛАР ЗЕРТХАНАСЫ</small></span></a><nav id="nav"><button data-page="home">Басты бет</button><button data-page="courses">Миссиялар</button><button data-page="journal">Журналым</button><button data-page="teacher">Мұғалім</button></nav><button id="profile-button" class="profile-pill">Оқушыны таңдау</button><button id="menu-button" class="menu-button" aria-label="Мәзір">☰</button></header>
+  <main id="app" class="app-shell" aria-live="polite"></main>
+  <footer><div class="footer-inner"><span>✳ EDU ROBOTICS</span><span>Роботты ойлап тап. Бағдарламаны сына. Нәтижені түсіндір.</span><span>Деректер осы браузерде сақталады</span></div></footer>
+  <dialog id="profile-dialog" class="dialog"><form id="profile-form" method="dialog"><button class="dialog-close" value="cancel" aria-label="Жабу">×</button><span class="kicker">Жеке зертхана</span><h2>Профиль аш</h2><p>Атың мен сыныбыңды енгіз. Жетістіктерің осы браузерде сақталады.</p><label>Аты-жөні<input id="profile-name" required maxlength="60" autocomplete="name" placeholder="Мысалы: Айдана Нұрланқызы"></label><label>Сыныбы<select id="profile-grade"><option>7А</option><option>7Ә</option><option>7Б</option><option>7В</option><option>7Г</option><option>Басқа</option></select></label><label id="other-grade-wrap" hidden>Сынып атауы<input id="other-grade" maxlength="16" placeholder="7Д"></label><button class="button primary" value="save">Зертханаға кіру <span>→</span></button></form></dialog>
+</body>
+</html>
